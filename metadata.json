@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Archiliostressia",
+  "description": "Une plateforme moderne et apaisante dédiée à la gestion du stress en tout lieu, proposant des méthodes de respiration, des exercices rapides et des programmes personnalisés.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
